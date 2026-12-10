@@ -1,0 +1,18 @@
+{
+  "name": "xgo-tmlanguage",
+  "version": "0.1.0",
+  "private": true,
+  "description": "TextMate grammar for the XGo programming language",
+  "license": "Apache-2.0 AND MIT",
+  "scripts": {
+    "test": "node --test tests/grammar.test.cjs",
+    "test:examples": "node --test tests/examples.test.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "vscode-oniguruma": "2.0.1",
+    "vscode-textmate": "9.4.1"
+  }
+}
